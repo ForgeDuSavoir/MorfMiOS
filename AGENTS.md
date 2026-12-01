@@ -2,7 +2,8 @@
 
 ## Structure du projet
 
-- `README.md` : point d’entrée de la documentation pour l’utilisateur final.
+- `README.md` : présentation du projet et point d’entrée de la documentation pour l’utilisateur final.
+- `docs/` : documentation détaillée du projet, dont `docs/Philosophie.md` pour la vision et les principes.
 - `ToDo.md` : liste des tâches à faire et des tâches terminées en attente de commit.
 - `brainstorming/` : notes de travail privées, dont les réflexions personnelles et la synthèse de la discussion avec ChatGPT. Exclure tout le dossier du versionnement avec `/brainstorming/` dans le `.gitignore` à la racine du projet. Ne pas publier ces notes.
 - `scripts/` : scripts propres au projet, dont `scripts/commit.sh`.
@@ -14,7 +15,7 @@ Consulte les notes de travail si elles sont utiles à la tâche. Une piste dans 
 - Lorsqu’une décision est validée, mets à jour la documentation concernée dans le même lot de changements. Remplace les informations devenues obsolètes plutôt que d’ajouter une note par-dessus.
 - Décris uniquement l’état actuel du projet et les décisions en vigueur. Lorsque la raison d’un choix aide à le comprendre ou à l’appliquer, résume-la brièvement.
 - Ne consigne pas le déroulement des discussions, les options abandonnées ou l’historique des modifications : Git conserve l’historique.
-- Reste concis. Évite les répétitions et ne crée un nouveau document que s’il répond à un besoin concret. Garde le `README.md` comme point d’entrée vers la documentation utile.
+- Reste concis. Évite les répétitions et ne crée un nouveau document que s’il répond à un besoin concret. Place la documentation détaillée dans `docs/` et garde le `README.md` comme point d’entrée vers les pages utiles.
 
 ## Tâches et commits
 

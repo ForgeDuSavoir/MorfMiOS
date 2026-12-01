@@ -1,1 +1,1 @@
-- [x] Remplir le README
+- [x] Rédiger la philosophie du projet pour guider les choix techniques

@@ -1,14 +1,16 @@
 # MorfMi OS
 
-MorfMi OS est un projet de système d’exploitation qui s’appuie sur une distribution Linux existante pour proposer un système complet, minimaliste et personnalisable avec l’aide d’une IA. À terme, il sera distribué sous forme d’image ISO pour rendre l’installation aussi simple que possible, sans devoir assembler et configurer les composants à la main.
+MorfMi OS est une distribution Linux hautement personnalisable avec l’aide de l'intelligence artificielle.
 
-## Vision et philosophie
+Son ambition est de créé un système qui s’adapter à ta façon de travailler, et non l’inverse. Tu choisis comment il se comporte, sans avoir à choisir les composants qui le font fonctionner, apprendre à configurer Linux ou écrire du code.
 
-Le système doit s’adapter à ta façon de travailler, et non l’inverse. Tu choisis comment il se comporte, sans avoir à choisir les composants qui le font fonctionner, apprendre à configurer Linux ou écrire du code.
+L'idée est de :
+- configurer un outil hautement personnalisable plutôt que de choisir parmi un catalogue d'outils
+- sans la complexité qui vient avec ce genre d'outils
 
-- **Des fondations simples, des usages personnalisables.** Le projet privilégie des composants existants, spécialisés et capables de fonctionner ensemble, plutôt que de réinventer ce que Linux fournit déjà.
-- **Configurer avant de développer.** L’IA s’appuie en priorité sur les réglages et les interactions des outils existants. L’objectif est que les changements puissent être vérifiés avant application et annulés si nécessaire.
-- **Un système qui fonctionne sans l’IA.** L’IA aide à façonner le système ; elle n’est pas nécessaire à son fonctionnement quotidien.
+Le choix de l'utilisateur se porte donc sur la manière de fonctionner et pas sur les outils utilisés. 
+
+Pour en savoir plus, voir la [philosophie du projet](docs/Philosophie.md).
 
 ## Comment ça fonctionnerait ?
 
